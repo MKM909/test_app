@@ -1,0 +1,28 @@
+<bitmap xmlns:android="http://schemas.android.com/apk/res/android"
+ 
+ android:autoMirrored="false"
+ 
+ android:gravity="center" 
+ 
+ android:src="@drawable/ic_wallpaper"
+ 
+ android:tint="#FFFF0F" 
+ 
+ android:tintMode="add"
+ 
+ android:alpha="1"
+ 
+ android:tileMode="clamp"
+ 
+ android:dither="true"
+ 
+ android:tileModeX="repeat" 
+ 
+ android:tileModeY="mirror"
+ 
+ android:filter="false"
+ 
+ android:antialias="true"
+ 
+ android:mipMap="true">
+ </bitmap>

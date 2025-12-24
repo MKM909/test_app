@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+	
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+	
+    xmlns:tools="http://schemas.android.com/tools"
+	
+    tools:context="com.appsnipp.mysettings.SettingsActivity"
+	
+    android:layout_width="match_parent"
+	
+	android:background="@drawable/cardshape"
+	
+    android:layout_height="match_parent"
+    >
+
+	<LinearLayout
+	
+		xmlns:android="http://schemas.android.com/apk/res/android"
+	
+		android:layout_width="match_parent"
+	
+		android:layout_height="match_parent"
+	
+		android:gravity="center"
+	
+		android:orientation="vertical">
+
+	
+		<EditText
+        
+			android:id="@+id/editText"
+        
+			android:layout_width="fill_parent"
+        
+			android:layout_height="200dp"
+        
+			android:ems="10"
+        
+			android:lines="10"
+        
+			android:minLines="5"
+        
+			android:maxLines="15"
+        
+			android:layout_marginBottom="15dp"
+        
+			android:gravity="top|left"
+        
+			android:hint="Enter Your goal here if you don't have any goal yet write No goals yet"
+        
+			android:inputType="textMultiLine"
+        
+        
+			android:padding="10dp" />
+
+    
+		<Button
+        
+			android:layout_width="wrap_content"
+        
+			android:layout_height="wrap_content"
+        
+			android:text="Set Your goal"
+        
+			android:padding="5dp"
+			
+        
+			android:background="@drawable/buttonstyle"
+        
+			android:textColor="#FFFFFF"
+        
+			android:textStyle="bold"
+        
+			android:id="@+id/setgoal"
+        
+			android:layout_below="@+id/editText"
+        
+			android:layout_alignParentLeft="true"
+        
+			android:layout_alignParentStart="true" />
+
+    
+		<Button
+        
+			android:layout_width="wrap_content"
+        
+			android:layout_height="wrap_content"
+        
+			android:text="Check your goal"
+        
+			android:padding="5dp"
+        
+			android:background="@drawable/buttonstyle"
+        
+			android:textColor="#FFFFFF"
+        
+			android:textStyle="bold"
+			
+			android:id="@+id/checkgoal"
+        
+			android:layout_below="@+id/setgoal"
+        
+			android:layout_alignParentRight="true"
+        
+			android:layout_alignParentEnd="true" />
+
+    
+		<TextView
+        
+			android:layout_width="wrap_content"
+        
+			android:layout_height="wrap_content"
+        
+			android:textSize="14sp"
+        
+			android:text="Tip : Write down in full details your goal and how you want to accomplish  them . We suggest you focus on only one goal this will help us remind you better and also add the goal widget to your home screen to help us remind you better."
+        
+			android:id="@+id/textView18"
+        
+			android:layout_marginTop="25dp"
+        
+			android:layout_below="@+id/checkgoal"
+        
+			android:layout_centerHorizontal="true" />
+		
+	
+	
+		<android.support.v7.widget.CardView
+		
+			xmlns:android="http://schemas.android.com/apk/res/android"
+		
+			xmlns:app="http://schemas.android.com/apk/res-auto"
+		
+			xmlns:tools="http://schemas.android.com/tools"
+		
+			android:id="@+id/card"
+		
+			android:layout_below="@id/textView18"
+		
+			android:layout_width="match_parent"
+		
+			android:layout_height="wrap_content"
+		
+			android:layout_gravity="center"
+		
+			android:layout_margin="15dp"
+		
+			tools:layout_editor_absoluteX="15dp">
+
+		
+			<LinearLayout
+			
+				android:layout_width="match_parent"
+			
+				android:layout_height="wrap_content"
+			
+			 	android:background="?attr/selectableItemBackground"
+			
+				android:clickable="true"
+			
+				android:focusable="true"
+			
+				android:orientation="vertical"
+			
+				android:padding="10dp">
+
+			
+				<TextView
+				
+					android:id="@+id/goal"
+				
+					android:textSize="20sp"
+				
+					android:layout_width="wrap_content"
+				
+					android:layout_height="wrap_content"
+				
+					android:layout_below="@id/textView18"/>
+
+		
+				</LinearLayout>
+
+
+	
+				</android.support.v7.widget.CardView>
+	
+	
+				
+</LinearLayout>
+</ScrollView>

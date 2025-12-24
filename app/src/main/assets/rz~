@@ -1,0 +1,129 @@
+StringBuffer stringBuffer = new StringBuffer();
+					try {
+						//Attaching BufferedReader to the FileInputStream by the help of InputStreamReader
+						BufferedReader inputReader = new BufferedReader(new InputStreamReader(
+																			ToolsActivity.this.openFileInput("name")));
+						String inputString;
+						//Reading data line by line and storing it into the stringbuffer
+						while ((inputString = inputReader.readLine()) != null) {
+							stringBuffer.append(inputString + "\n");
+						}
+
+					} catch (IOException e) {
+						e.printStackTrace();
+					}
+					
+					pname.setText(stringBuffer.toString());
+					
+					
+					
+					
+					button.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) 
+				{
+					
+					String n = name.getText().toString();
+					String a = address.getText().toString();
+					String p = phoneNo.getText().toString();
+					String h = hobbies.getText().toString();
+					String an = accountNo.getText().toString();
+					
+					
+					try {
+						fos = ToolsActivity.this.openFileOutput("name", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(n.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("address", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(a.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("PhoneNumber", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(p.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("Hobbies", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(h.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFilt eOutput("AccountNumber", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(an.getBytes());
+						fos.close();
+
+
+					} catch (FileNotFoundException e) {e.printStackTrace();}
+					catch (IOException e) {e.printStackTrace();}
+					
+					
+					AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(this);
+// ...Irrelevant code for customizing the buttons and title
+		LayoutInflater inflater = this.getLayoutInflater();
+		View dialogView = inflater.inflate(R.layout.password, null);
+		dialogBuilder.setView(dialogView);
+		
+		verify = (Button) dialogView.findViewById(R.id.verify);
+		password = (EditText) dialogView.findViewById(R.id.password);
+		
+		
+		
+		verify.setOnClickListener(new View.OnClickListener(){
+
+				@Override
+				public void onClick(View arg0) {
+					StringBuffer stringBuffer = new StringBuffer();
+					try {
+						//Attaching BufferedReader to the FileInputStream by the help of InputStreamReader
+						BufferedReader inputReader = new BufferedReader(new InputStreamReader(
+																			ToolsActivity.this.openFileInput("Password")));
+						String inputString;
+						//Reading data line by line and storing it into the stringbuffer
+						while ((inputString = inputReader.readLine()) != null) {
+							stringBuffer.append(inputString + "\n");
+						}
+
+					} catch (IOException e) {
+						e.printStackTrace();
+					}
+					
+					String file = stringBuffer.toString();
+					String key = password.getText().toString();
+					
+					
+					if (file == key)
+						{
+							
+							pname.setText("Hello");
+							
+							
+						}
+						
+						
+						
+					if (file != key)
+						{
+							Intent i = new Intent(getApplicationContext(),MainActivity.class);
+							startActivity(i);
+							
+						}
+					
+					
+					
+				}
+				
+			});
+			
+			
+			
+		AlertDialog alertDialog = dialogBuilder.create();
+	    alertDialog.show();
+		
+	}
+					
+					
+					

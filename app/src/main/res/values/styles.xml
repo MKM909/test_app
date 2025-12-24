@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#9A42E5</item>
+        <item name="colorPrimaryDark">#9F62FF</item>
+        <item name="colorAccent">#C845EE</item>
+	</style>
+	
+	<style name="Widget.MaterialComponents.BottomAppBar" parent="Widget.MaterialComponents.BottomAppBar">
+        <item name="colorPrimary">#7A42E5</item>
+        <item name="colorPrimaryDark">#8F62FF</item>
+        <item name="colorAccent">#A845EE</item>
+	</style>
+	
+	<style name="collapsetheme">
+
+        <item name="android:textColor">#FFFFFF</item>
+
+        <item name="android:textSize">40sp</item>
+
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+    <style name="collapsetheme2">
+
+        <item name="android:textColor">#FFF666</item>
+
+        <item name="android:textSize">20sp</item>
+
+        <item name="android:textStyle">bold</item>
+		
+	</style>
+	
+	
+	
+	<style name="AppTheme.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!--styles for education app-->
+    <style name="viewParent">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+    </style>
+
+    <style name="viewParent.headerText">
+        <item name="android:textColor">@color/contentTextColor</item>
+        <item name="android:textSize">@dimen/headerTextSize</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="viewParent.headerText.settingsMiniTitle">
+        <item name="android:textColor">#5D5C5C</item>
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:layout_marginTop">20dp</item>
+    </style>
+
+    <style name="settingsText" parent="viewParent.headerText.settingsMiniTitle">
+        <item name="android:textColor">@color/miniTitle</item>
+        <item name="android:layout_gravity">center_vertical</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:drawablePadding">20dp</item>
+    </style>
+    <style name="viewParent.headerText.settingsTextIcon" parent="settingsText">
+        <item name="android:drawableRight">@drawable/ic_more</item>
+    </style>
+	
+	
+	<style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+
+    <style name="AppTheme.NoActionBar.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="AppTheme.NoActionBar.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+	
+	
+	
+</resources>

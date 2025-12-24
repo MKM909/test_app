@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+	android:background="@drawable/cardshape"
+    android:fitsSystemWindows="true"
+    tools:context="com.test.premium.code.MainActivity">
+	<android.support.design.widget.AppBarLayout
+        android:id="@+id/app_bar"
+		android:background="@drawable/cardshape"
+        android:layout_width="match_parent"
+        android:layout_height="350dp"
+        android:fitsSystemWindows="true"
+        android:theme="@style/AppTheme">
+
+        <android.support.design.widget.CollapsingToolbarLayout
+            android:id="@+id/toolbar_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fitsSystemWindows="true"
+            app:contentScrim="?attr/colorPrimary"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed">
+
+
+			<VideoView
+				app:layout_collapseMode="pin"
+
+				android:layout_width="fill_parent"
+
+				android:layout_height="fill_parent"
+
+				android:id="@+id/video"
+
+				android:layout_centerInParent="true"/>
+
+			
+
+
+            <android.support.v7.widget.Toolbar
+                android:id="@+id/toolbar"
+				android:background="@drawable/cardshape"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="parallax"
+				android:title="TestApp"
+                app:popupTheme="@style/AppTheme" />
+
+        </android.support.design.widget.CollapsingToolbarLayout>
+    </android.support.design.widget.AppBarLayout>
+
+	<android.support.v4.widget.NestedScrollView 
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+        android:layout_marginBottom="50dp"
+		android:animateLayoutChanges="true"
+		android:background="@drawable/cardshape"
+		app:layout_behavior="@string/appbar_scrolling_view_behavior"
+		android:fillViewport="true">
+		
+
+		<TextView
+			android:textAlignment="center"
+			android:text="Welcome to MeApp an app made for you to help ease out the stress of downloading several apps or going to different websites. This app was made especially for Nigerians. MeApp is a multipurpose tool used for doing most of the things you do in different apps. You can use Facebook, Instagram, YouTube, use maps to find your way, shopping  online, games online, search through popular search engines,  write notes and a todolist,Watch TV,get the hottest health,Celebrity, Breaking news and so much more.It is Premium codes First published app followed by Animem. Thanks for downloading MeApp. If you would like to donate to the development of future apps contact our hotline: 0912 643 3601 , now!"
+            android:textColor="#000"
+			android:textSize="28sp"
+			android:textStyle="bold"
+			android:layout_marginBottom="5dp"
+			android:padding="12dp"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content" />
+		
+
+		
+		
+
+	</android.support.v4.widget.NestedScrollView>
+
+
+    <android.support.design.widget.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="12dp"
+		android:onClick="intent"
+        android:src="@drawable/ic_home"
+        app:layout_anchor="@id/app_bar"
+        app:layout_anchorGravity="bottom|right" />
+
+</android.support.design.widget.CoordinatorLayout>

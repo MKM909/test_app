@@ -1,0 +1,187 @@
+StringBuffer stringBuffer = new StringBuffer();
+					try {
+						//Attaching BufferedReader to the FileInputStream by the help of InputStreamReader
+						BufferedReader inputReader = new BufferedReader(new InputStreamReader(
+																			ToolsActivity.this.openFileInput("name")));
+						String inputString;
+						//Reading data line by line and storing it into the stringbuffer
+						while ((inputString = inputReader.readLine()) != null) {
+							stringBuffer.append(inputString + "\n");
+						}
+
+					} catch (IOException e) {
+						e.printStackTrace();
+					}
+					
+					pname.setText(stringBuffer.toString());
+					
+					
+					
+					
+					button.setOnClickListener(new View.OnClickListener() {
+				@Override
+				public void onClick(View v) 
+				{
+					
+					String n = name.getText().toString();
+					String a = address.getText().toString();
+					String p = phoneNo.getText().toString();
+					String h = hobbies.getText().toString();
+					String an = accountNo.getText().toString();
+					
+					
+					try {
+						fos = ToolsActivity.this.openFileOutput("name", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(n.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("address", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(a.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("PhoneNumber", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(p.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFileOutput("Hobbies", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(h.getBytes());
+						fos.close();
+
+						fos = ToolsActivity.this.openFilt eOutput("AccountNumber", Context.MODE_PRIVATE);
+						//default mode is PRIVATE, can be APPEND etc.
+						fos.write(an.getBytes());
+						fos.close();
+
+
+					} catch (FileNotFoundException e) {e.printStackTrace();}
+					catch (IOException e) {e.printStackTrace();}
+					
+					
+					AlertDialog.Builder dialogBuilder = new AlertDialog.Builder(this);
+// ...Irrelevant code for customizing the buttons and title
+		LayoutInflater inflater = this.getLayoutInflater();
+		View dialogView = inflater.inflate(R.layout.password, null);
+		dialogBuilder.setView(dialogView);
+		
+		verify = (Button) dialogView.findViewById(R.id.verify);
+		password = (EditText) dialogView.findViewById(R.id.password);
+		
+		
+		
+		verify.setOnClickListener(new View.OnClickListener(){
+
+				@Override
+				public void onClick(View arg0) {
+					StringBuffer stringBuffer = new StringBuffer();
+					try {
+						//Attaching BufferedReader to the FileInputStream by the help of InputStreamReader
+						BufferedReader inputReader = new BufferedReader(new InputStreamReader(
+																			ToolsActivity.this.openFileInput("Password")));
+						String inputString;
+						//Reading data line by line and storing it into the stringbuffer
+						while ((inputString = inputReader.readLine()) != null) {
+							stringBuffer.append(inputString + "\n");
+						}
+
+					} catch (IOException e) {
+						e.printStackTrace();
+					}
+					
+					String file = stringBuffer.toString();
+					String key = password.getText().toString();
+					
+					
+					if (file == key)
+						{
+							
+							pname.setText("Hello");
+							
+							
+						}
+						
+						
+						
+					if (file != key)
+						{
+							Intent i = new Intent(getApplicationContext(),MainActivity.class);
+							startActivity(i);
+							
+						}
+					
+					
+					
+				}
+				
+			});
+			
+			
+			
+		AlertDialog alertDialog = dialogBuilder.create();
+	    alertDialog.show();
+		
+	}
+					
+					
+				  <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#075E54"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+		
+		<LinearLayout
+            android:id="@+id/lyt_back"
+            android:layout_width="wrap_content"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingLeft="5dp"
+            android:paddingRight="5dp">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="0dp" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/profileCircleImageView"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:civ_border_width="5dp"
+                app:civ_border_color="@color/imageBorderColor"
+                android:src="@drawable/ic_user"
+                android:layout_marginRight="10dp"/>
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="3dp"
+            android:paddingRight="3dp">
+
+            <TextView
+                android:fontFamily="sans-serif-medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+
+                android:textColor="@android:color/white" />
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Online"
+
+                android:textColor="#F5F5F5" />
+
+        </LinearLayout>	

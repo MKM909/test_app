@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.design.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    tools:context="com.test.premium.code.MainActivity">
+
+	
+	
+<LinearLayout
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	android:gravity="center"
+	android:orientation="vertical">
+
+	<android.support.v7.widget.CardView
+		xmlns:app="http://schemas.android.com/apk/res-auto"
+		xmlns:android="http://schemas.android.com/apk/res/android"
+		xmlns:tools="http://schemas.android.com/tools"
+		android:layout_width="fill_parent"
+		android:layout_height="fill_parent"
+		android:layout_marginTop="0dp"
+		android:layout_marginBottom="16dp"
+		android:layout_marginLeft="16dp"
+		android:layout_marginRight="16dp"
+		app:cardElevation="20dp"
+		app:cardCornerRadius="10dp">
+
+
+		<LinearLayout
+			android:layout_gravity="center_horizontal|center_vertical"
+			android:layout_margin="6dp"
+			android:orientation="vertical"
+			android:layout_width="fill_parent"
+			android:layout_height="fill_parent"
+			android:background="@drawble/cardshape">
+
+
+
+			<TextView
+				android:id="@+id/textViewTo"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="To: "
+				android:textSize="20sp"
+				android:textStyle="bold"/>
+
+			<TextView
+				android:background="@drawble/cardshape"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="okohmicahpremiumcode@gmail.com"
+				android:textSize="20sp"
+				android:textStyle="bold"/>
+
+
+			<TextView
+				android:id="@+id/textViewSubject"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Subject : "
+				android:textSize="20sp"
+				android:textStyle="bold"/>
+
+			<TextView
+				android:background="@drawble/cardshape"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="Complaints and Suggestions"
+				android:textSize="20sp"
+				android:textStyle="bold"/>
+
+
+			<TextView
+				android:id="@+id/textViewMessage"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="5dp"
+				android:text="Message : "
+				android:textSize="20sp"
+				android:textStyle="bold" />
+
+			<EditText
+				android:id="@+id/editTextMessage"
+				android:layout_marginTop="5dp"
+				android:layout_width="match_parent"
+				android:padding="4dp"
+				android:layout_height="wrap_content"
+				android:inputType="textMultiLine"
+				android:lines="5"
+				android:gravity="top" />
+
+			<Button
+				android:id="@+id/buttonSend"
+				android:layout_width="fill_parent"
+				android:layout_marginTop="10dp"
+				android:layout_height="wrap_content"
+				android:background="@drawable/buttonstyle"
+				android:textColor="#FFFFFF"
+				android:textSize="20sp"
+				android:textStyle="bold"
+				android:text="Send" />
+
+		</LinearLayout>
+
+	</android.support.v7.widget.CardView>
+</LinearLayout>
+
+
+	<android.support.design.widget.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+		android:onClick="intent"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/fab_margin"
+        android:src="@drawable/ic_home" />
+
+</android.support.design.widget.CoordinatorLayout>

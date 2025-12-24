@@ -1,0 +1,95 @@
+package com.test.premium.code.activities;
+
+import android.os.Bundle;
+import android.support.v7.app.AppCompatActivity;
+import com.test.premium.code.R;
+import android.widget.*;
+import android.app.*;
+import android.webkit.*;
+import android.view.*;
+import android.content.*;
+
+public class VideoActivity extends AppCompatActivity {
+	
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_video);
+		
+		TabHost th = (TabHost) findViewById(R.id.host);
+		th.setup();
+		TabHost.TabSpec spec = th.newTabSpec("Tab one");
+		spec.setContent(R.id.tab1);
+		spec.setIndicator("Youtube");
+		th.addTab(spec);
+
+		spec = th.newTabSpec("Tab Two");
+		spec.setContent(R.id.tab2);
+		spec.setIndicator("Tv");
+		th.addTab(spec);
+		
+		final ProgressDialog progressDialog = new ProgressDialog(this);
+		progressDialog.setMessage("Loading Data...");
+		progressDialog.setCancelable(false);
+		WebView web_view = findViewById(R.id.web_view);
+		web_view.requestFocus();
+		web_view.getSettings().setJavaScriptEnabled(true);
+		web_view.getSettings().setAppCachePath(getApplicationContext().getFilesDir().getAbsolutePath() + "/cache");
+		web_view.loadUrl("https://www.youtube.com/");
+		web_view.setWebViewClient(new WebViewClient() {
+				@Override
+				public boolean shouldOverrideUrlLoading(WebView view, String url) {
+					view.loadUrl(url);
+					return true;
+				}
+			});
+		web_view.setWebChromeClient(new WebChromeClient() {
+				public void onProgressChanged(WebView view, int progress) {
+					if (progress < 100) {
+						progressDialog.show();
+					}
+					if (progress == 100) {
+						progressDialog.dismiss();
+					}
+				}
+			});
+
+
+		final ProgressDialog progressDialog2 = new ProgressDialog(this);
+		progressDialog2.setMessage("Loading Data...");
+		progressDialog2.setCancelable(false);
+		WebView web_view2 = findViewById(R.id.web_view2);
+		web_view2.requestFocus();
+		web_view2.getSettings().setJavaScriptEnabled(true);
+		web_view2.getSettings().setAppCachePath(getApplicationContext().getFilesDir().getAbsolutePath() + "/cache");
+		web_view2.loadUrl("https://tubitv.com/home");
+		web_view2.setWebViewClient(new WebViewClient() {
+				@Override
+				public boolean shouldOverrideUrlLoading(WebView view, String url) {
+					view.loadUrl(url);
+					return true;
+				}
+			});
+		web_view2.setWebChromeClient(new WebChromeClient() {
+				public void onProgressChanged(WebView view, int progress) {
+					if (progress < 100) {
+						progressDialog.show();
+					}
+					if (progress == 100) {
+						progressDialog.dismiss();
+					}
+				}
+			});
+		
+    }
+	
+	
+	public void intent(View view)
+	{
+
+		Intent i = new Intent(getApplicationContext(),MainActivity.class);
+		startActivity(i);
+
+	}
+	
+}

@@ -1,0 +1,122 @@
+package com.test.premium.code.activities;
+
+import android.os.Bundle;
+import android.support.v7.app.AppCompatActivity;
+import com.test.premium.code.R;
+import android.speech.tts.TextToSpeech;
+import android.widget.*;
+import java.util.*;
+import android.view.View.*;
+import android.view.*;
+
+public class TextToSpeech extends AppCompatActivity {
+	TextToSpeech textToSpeech;
+	EditText editText;
+	ImageView speak;
+	RadioGroup enabledRadioGroup;
+	
+	
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_text_to_speech);
+		
+		
+		
+		
+		enabledRadioGroup = findViewById(R.id.enabledRadioGroup);
+		
+		editText = findViewById(R.id.editText);
+		textToSpeech = new TextToSpeech(getApplicationContext(),new TextToSpeech.OnInitListener() 
+		{
+			@Override
+			public void onInit(int status) 
+			{
+			
+				if(status != TextToSpeech.ERROR) 
+					
+					{
+						
+					enabledRadioGroup.setOnCheckedChangeListener(new RadioGroup.OnCheckedChangeListener() {
+							@Override
+							public void onCheckedChanged(RadioGroup group, int i) {
+								int id = enabledRadioGroup.getCheckedRadioButtonId();
+								switch (id) 
+								{
+									case R.id.us:
+										textToSpeech.setLanguage(Locale.US);
+										break;
+									case R.id.canada:
+										textToSpeech.setLanguage(Locale.CANADA);
+										break;
+									case R.id.germany:
+										textToSpeech.setLanguage(Locale.GERMANY);
+										break;
+									case R.id.italy:
+										textToSpeech.setLanguage(Locale.ITALY);
+										break;
+									case R.id.japan:
+										textToSpeech.setLanguage(Locale.JAPAN);
+										break;
+									default:
+										textToSpeech.setLanguage(Locale.UK);
+										break;
+
+
+								}
+
+
+
+							}
+
+						});
+						
+					}
+				
+				
+			}
+			
+			
+			
+		});
+		
+		
+		
+
+        
+		
+		speak = findViewById(R.id.speak);
+		speak.setOnClickListener(new View.OnClickListener() {
+			@Override
+			public void onClick(View v)
+			{
+				String toSpeak = editText.getText().toString();
+				textToSpeech.speak(toSpeak, TextToSpeech.QUEUE_FLUSH, null);
+			}
+			
+			
+			
+		});
+		
+		
+		
+    }
+
+	@Override
+	protected void onPause()
+	{
+		if(textToSpeech != null){
+			textToSpeech.stop();
+			textToSpeech.shutdown();
+			 
+			
+			
+		}
+		
+		
+		// TODO: Implement this method
+		super.onPause();
+	}
+
+	
+}

@@ -1,0 +1,46 @@
+<menu xmlns:tools="http://schemas.android.com/tools"
+	
+	xmlns:android="http://schemas.android.com/apk/res/android"
+
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+	
+	>
+    
+	<item android:id="@+id/item1"
+
+        android:title="video call"
+
+        android:icon="@drawable/video_call"
+
+        app:showAsAction="always"/>
+
+    <item android:id="@+id/item2"
+
+        android:title=""
+		
+		android:icon="@drawable/call"
+
+        app:showAsAction="always"/>
+	
+	
+	
+	<item android:id="@+id/item3"
+
+		android:title="Set Image"
+
+	/>
+
+	<item android:id="@+id/item4"
+
+		android:title="Set Name"
+
+	/>
+
+	<item android:id="@+id/item5"
+
+		android:title="Settings"
+
+	/>
+
+	
+</menu>

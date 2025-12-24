@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.test.premium.code"
+    android:versionCode="1"
+    android:versionName="1.0" >
+
+    <uses-sdk
+        android:minSdkVersion="16"
+        android:targetSdkVersion="27" />
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:resizeableActivity="true"
+        android:supportsRtl="true"
+        android:theme="@style/AppTheme" >
+        <receiver android:name="com.test.premium.code.SimpleWidgetProvider" >
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/simple_widget_info" />
+        </receiver>
+        <receiver android:name="com.test.premium.code.AlarmReceiver" />
+
+        <activity
+            android:name="com.test.premium.code.activities.MainActivity"
+            android:label="@string/app_name" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name="com.test.premium.code.activities.SecondActivity"
+            android:label="MeApp" />
+        <activity
+            android:name="com.test.premium.code.activities.OnlineActivity"
+            android:label="Social Media" />
+        <activity
+            android:name="com.test.premium.code.activities.VideoActivity"
+            android:label="Tv and Videos" />
+        <activity
+            android:name="com.test.premium.code.activities.NewsActivity"
+            android:label="All News" />
+        <activity
+            android:name="com.test.premium.code.activities.FashionActivity"
+            android:label="Fashion" />
+        <activity
+            android:name="com.test.premium.code.activities.MusicActivity"
+            android:label="Music" />
+        <activity
+            android:name="com.test.premium.code.activities.SearchActivity"
+            android:label="Search The Web" />
+        <activity
+            android:name="com.test.premium.code.activities.GameActivity"
+            android:label="Games" />
+        <activity
+            android:name="com.test.premium.code.activities.ShoppingActivity"
+            android:label="Shopping Online" />
+        <activity
+            android:name="com.test.premium.code.activities.Donate"
+            android:label="Donate" />
+        <activity
+            android:name="com.test.premium.code.activities.ToolsActivity"
+            android:label="Tools" />
+        <activity
+            android:name="com.test.premium.code.activities.AccountNumber"
+            android:label="Account Number" />
+        <activity
+            android:name="com.test.premium.code.activities.Call"
+            android:label="Make A Call" />
+        <activity
+            android:name="com.test.premium.code.activities.AddDataActivity"
+            android:label="Diary" />
+        <activity
+            android:name="com.test.premium.code.activities.InstructionActivity"
+            android:label="Diary" />
+        <activity
+            android:name="com.test.premium.code.activities.NoteActivity"
+            android:label="Diary" />
+        <activity
+            android:name="com.test.premium.code.activities.UpdateActivity"
+            android:label="Diary" />
+        <activity
+            android:name="com.test.premium.code.activities.DialogActivity"
+            android:label="Profile Edit" />
+        <activity
+            android:name="com.test.premium.code.activities.ContactActivity"
+            android:label="Complaints and Suggestions" />
+        <activity
+            android:name="com.test.premium.code.activities.GoalActivity"
+            android:label="Your Goal" />
+        <activity
+            android:name="com.test.premium.code.activities.Goal"
+            android:label="Your Goal" />
+        <activity
+            android:name="com.test.premium.code.activities.SimpleWidgetProvider"
+            android:label="none" />
+        <activity
+            android:name="com.test.premium.code.activities.Speech"
+            android:label="Pronounce" />
+        <activity
+            android:name="com.test.premium.code.activities.CalculateActivity"
+            android:label="Calculator" />
+        <activity
+            android:name="com.test.premium.code.activities.TodolistActivity"
+            android:label="ToDoList" />
+        <activity
+            android:name="com.test.premium.code.activities.AlarmActivity"
+            android:label="Alarm" />
+        <activity
+            android:name="com.test.premium.code.activities.SongActivity"
+            android:label="MusicPlayer" />
+
+        <service android:name="com.test.premium.code.SongActivity" />
+    </application>
+
+</manifest>

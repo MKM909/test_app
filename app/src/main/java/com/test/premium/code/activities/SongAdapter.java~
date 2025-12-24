@@ -1,0 +1,5 @@
+package com.test.premium.code.activities;
+
+public class SongAdapter
+{
+}

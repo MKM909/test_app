@@ -1,0 +1,1151 @@
+
+ 
+//General  attributes.
+ 
+//Note: All attributes in JAVA have the same explanation in XML attributes.
+ 
+anyView=findViewById(R.id.myView);
+ 
+anyView.setWidth(ViewGroup.LayoutParams.MATCH_PARENT);
+ 
+anyView.getWidth();
+ 
+anyView.setHeight(ViewGroup.LayoutParams.WRAP_CONTENT);
+ 
+anyView.getHeight();
+ 
+anyView.setPadding(10,10,10,10);
+ 
+anyView.getPaddingBottom();
+ 
+anyView.getPaddingTop();
+ 
+anyView.getPaddingLeft();
+ 
+anyView.getPaddingRight();
+ 
+anyView.setGravity(Gravity.CENTER);
+ 
+anyView.getGravity();
+ 
+anyView.setVisibility(View.INVISIBLE);
+ 
+anyView.getVisibility();
+ 
+anyView.setEnabled(true);
+ 
+anyView.isEnabled();
+ 
+anyView.setAlpha(0.5f);
+ 
+anyView.getAlpha();
+ 
+anyView.setBackgroundResource(R.drawable.ic_wallpaper);
+ 
+anyView.setBackgroundColor(Color.RED);
+ 
+anyView.getBackground();
+ 
+anyView.setBackgroundTintList(ColorStateList.valueOf(Color.parseColor("#000000")));//Api >=21.
+ 
+anyView.setBackgroundTintMode(PorterDuff.Mode.MULTIPLY);//Api >=21.
+ 
+anyView.getBackgroundTintList();//Api >=21.
+ 
+anyView.getBackgroundTintMode();//Api >=21.
+ 
+anyView.setElevation(20f);//Api >=21.
+ 
+anyView.getElevation();//Api >=21.
+ 
+anyView.setTranslationZ(20f);//Api >=21.
+ 
+anyView.getTranslationZ();//Api >=21.
+ 
+anyView.setOutlineSpotShadowColor(Color.RED);//Api >=28.
+ 
+anyView.getOutlineSpotShadowColor();//Api >=28.
+ 
+anyView.setOutlineAmbientShadowColor(Color.parseColor("#ffffff"));//Api >=28.
+ 
+anyView.getOutlineAmbientShadowColor();//Api >=28.
+ 
+anyView.setOutlineProvider(ViewOutlineProvider.BOUNDS);//Api >=21.
+ 
+anyView.getOutlineProvider();//Api >=21.
+ 
+anyView.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);//Api >=17.
+ 
+anyView.getLayoutDirection();//Api >=17.
+ 
+anyView.setTag(R.id.textView,"anyTag");
+ 
+anyView.getTag();
+ 
+anyView.setCompoundDrawables(getActivity().getResources().getDrawable(R.drawable.ic_wallpaper),null,null,null);
+ 
+//Another method.
+ 
+Drawable img=getActivity().getResources().getDrawable(R.drawable.ic_wallpaper);
+ 
+img.setBounds(0,0,60,60);
+ 
+anyView.setCompoundDrawables(img,null,null,null);
+ 
+anyView.getCompoundDrawables();
+ 
+anyView.setCompoundDrawablePadding(120);
+ 
+anyView.getCompoundPaddingBottom();
+ 
+anyView.getCompoundPaddingTop();
+ 
+anyView.getCompoundPaddingLeft();
+ 
+anyView.getCompoundPaddingStart();//Api >=17.
+ 
+anyView.getCompoundPaddingRight();
+ 
+anyView.getCompoundPaddingEnd();//Api >=17.
+ 
+anyView.setCompoundDrawableTintList(ColorStateList.valueOf(Color.parseColor("#ffffff")));//Api >=23.
+ 
+anyView.getCompoundDrawableTintList();//Api >=23.
+ 
+anyView.setCompoundDrawableTintMode(PorterDuff.Mode.ADD);//Api >=23.
+ 
+anyView.getCompoundDrawableTintMode();//Api >=23.
+ 
+anyView.setFitsSystemWindows(true);
+ 
+anyView.getFitsSystemWindows();
+ 
+anyView.setRotation(90f);
+ 
+anyView.getRotation();
+ 
+anyView.setRotationX(45f);
+ 
+anyView.getRotationX();
+ 
+anyView.setRotationY(45f);
+ 
+anyView.getRotationY();
+ 
+anyView.setClickable(true);
+ 
+anyView.isClickable();
+ 
+anyView.setContextClickable(true);//Api >=23.
+ 
+anyView.isContextClickable();//Api >=23.
+ 
+anyView.setKeepScreenOn(true);
+ 
+anyView.getKeepScreenOn();
+ 
+anyView.setLayerType(View.LAYER_TYPE_HARDWARE,null);
+ 
+anyView.getLayerType();
+ 
+anyView.setScaleX(20f);
+ 
+anyView.getScaleX();
+ 
+anyView.setScaleY(20f);
+ 
+anyView.getScaleY();
+ 
+anyView.setTranslationX(20f);
+ 
+anyView.getTranslationX();
+ 
+anyView.setTranslationY(20f);
+ 
+anyView.getTranslationY();
+ 
+anyView.setSoundEffectsEnabled(true);
+ 
+anyView.isSoundEffectsEnabled();
+ 
+anyView.setHorizontalFadingEdgeEnabled(true);
+ 
+anyView.isHorizontalFadingEdgeEnabled();
+ 
+anyView.setVerticalFadingEdgeEnabled(true);
+ 
+anyView.isVerticalFadingEdgeEnabled();
+ 
+anyView.setFadingEdgeLength(20);
+ 
+anyView.getHorizontalFadingEdgeLength();
+ 
+anyView.getVerticalFadingEdgeLength();
+ 
+anyView.setForceDarkAllowed(true);//Api >=29.
+ 
+anyView.isForceDarkAllowed();//Api >=29.
+ 
+anyView.setAllCaps(true);
+ 
+anyView.isAllCaps();//Api >=28.
+ 
+anyView.cancelLongPress();
+ 
+anyView.setOnClickListener(new onClickListener{...});
+ 
+anyView.setOnLongClickListener(new onLongClickListener{...});
+ 
+anyView.performLongClick();//Click the view.
+ 
+anyView.performContextClick();//Click the context view, Api >=23.
+ 
+//Use animations.
+ 
+Animation animation= AnimationUtils.loadAnimation(getActivity(),R.anim.myanimation);
+ 
+anyView.startAnimation(animation);//View start animation.
+ 
+LayoutAnimationController animationController=AnimationUtils.loadLayoutAnimation(getActivity(),R.anim.mylayoutanimation);
+ 
+anyLayout.setLayoutAnimation(animationController);//Layout start animation.
+ 
+ 
+
+ 
+//WebView attributes.
+ 
+webView.loadUrl("https://www.google.com");
+ 
+webView.getUrl();
+ 
+webView.loadData("htmlString","text/html; charset=UTF-8",null);
+ 
+webView.loadDataWithBaseURL("https://google.com","htmlString","text/html","utf-8",null);
+ 
+webView.canGoBack();//Gets whether this webView has a back history item.
+ 
+webView.canGoBackOrForward(1);//Gets whether the page can go back or forward the given number of steps.
+ 
+webView.canGoForward();//Gets whether this webView has a back history item.
+ 
+webView.goBack();
+ 
+webView.goBackOrForward(1);
+ 
+webView.goForward();
+ 
+webView.clearCache(true);
+ 
+webView.clearFormData();
+ 
+webView.clearHistory();
+ 
+webView.clearSslPreferences();//Clear the SSL preference table stored in response to proceeding with SSL certificate error.
+ 
+webView.clearMatches();//Clear the highlight surrounding text created by findAllAsync.
+ 
+webView.computeScroll();//Called by a parent to request that a child update its values from mScrollX and mScrollY if necessary.
+ 
+webView.copyBackForwardList();//Get  the webBackForwardList for this webView.
+ 
+webView.findAllAsync("Word");//Find all instance of find on the page and highlight them,asynchronously.
+ 
+webView.findNext(true);//Highlight  and scroll to the next match found by findAllAsync.
+ 
+webView.findFocus();
+ 
+webView.setFindListener(new WebView.FindListener() {
+ 
+@Override
+ 
+public void onFindResultReceived(int actionMatchOrdinal, int numberOfMatches, boolean isDoneCounting) {  
+ 
+}
+ 
+});
+ 
+webView.flingScroll(1,1);//How fast the user scrolled determines how quickly and how far the view will scroll;
+ 
+webView.getCertificate();//Gets the SSL certificate for the main top-level page or null if there is no certificate (the site is not secure).
+ 
+webView.getContentHeight();//Gets the height of html content.
+ 
+webView.getFavicon();//Gets the favicon of the current page.
+ 
+WebView.HitTestResult hitTestResult=webView.getHitTestResult();
+ 
+ if( hitTestResult.getType()==WebView.HitTestResult.IMAGE_TYPE){
+ 
+
+ 
+}
+ 
+webView.getHitTestResult();//Gets HitTestResult based on the current cursor mode.
+ 
+webView.getOriginalUrl();//Gets original url for the current page.
+ 
+webView.getProgress();//Gets the progress for the current page.
+ 
+webView.getTitle();//Gets the title for the current page.
+ 
+webView.getUrl();//Gets the URL for the current page.
+ 
+webView.getHandler();
+ 
+webView.isPrivateBrowsingEnabled();
+ 
+webView.isVisibleToUserForAutofill();//Api >=28.
+ 
+webView.pageDown(true);//Scroll the contents of this webView down by half the page size.
+ 
+webView.pageUp(true);//Scroll the contents of this webView up by half the page size.
+ 
+webView.pauseTimers();//Pauses all layouts, parsing and javaScript timers for all webView.
+ 
+webView.resumeTimers();
+ 
+webView.performLongClick();//Call the OnLongClickListener if it is defined.
+ 
+webView.reload();//Reloads the current URL;
+ 
+webView.stopLoading();
+ 
+webView.setBackgroundColor(Color.RED);//Set background color for this view.
+ 
+webView.getBackground();
+ 
+
+ 
+webView.requestChildRectangleOnScreen();//Called when a child of this group wants a particular rectangle to be positioned onto the screen.
+ 
+webView.requestFocus();//Call this to try to give focus to a specific view.
+ 
+webView.requestFocusNodeHref(Message hrefMsg);//Request the anchor or image element URL at the last tapped point.
+ 
+webView.requestImageRef(Message msg);//Request the URL of the image last touched by user.
+ 
+webView.restoreState(Bundle state);//Restore the state of this webView from the given map used in onRestoreInstanceState (Bundle).
+ 
+webView.saveState(Bundle state);//Save the state of this webView used onSavedInstanceState (Bundle).
+ 
+webView.saveWebArchive("filename");//Save the current view as a web archive.
+ 
+webView.getWebChromeClient();//Api >=26.
+ 
+webView.getWebViewClient();//Api >=26.
+ 
+webView.getWebViewLooper();//Api >=28.
+ 
+webView.getWebViewRenderProcess();//Api >=29.
+ 
+webView.getWebViewRenderProcessClient();//Api >=29.
+ 
+webView.getSettings().setJavaScriptCanOpenWindowsAutomatically(true);
+ 
+webView.getSettings().getJavaScriptCanOpenWindowsAutomatically();
+ 
+webView.getSettings().setJavaScriptEnabled(true);
+ 
+webView.getSettings().getJavaScriptEnabled();
+ 
+webView.getSettings().setMixedContentMode(WebSettings.MIXED_CONTENT_COMPATIBILITY_MODE);//Content that loaded over HTTP connection, but which loads resources (such as image, audio, stylesheet,...) over Http connection.
+ 
+webView.getSettings().getMixedContentMode();
+ 
+webView.getSettings().setAllowContentAccess(true);
+ 
+webView.getSettings().setAllowFileAccess(true);//Allow to access mobile files.
+ 
+webView.getSettings().getAllowFileAccess();
+ 
+webView.getSettings().setAllowFileAccessFromFileURLs(true);
+ 
+webView.getSettings().getAllowFileAccessFromFileURLs();
+ 
+webView.getSettings().setAllowUniversalAccessFromFileURLs(true);
+ 
+webView.getSettings().getAllowUniversalAccessFromFileURLs();
+ 
+webView.getSettings().setAppCacheEnabled(true);
+ 
+webView.getSettings().setAppCachePath("path");
+ 
+webView.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ONLY);
+ 
+webView.getSettings().getCacheMode();
+ 
+webView.getSettings().setBlockNetworkImage(true);
+ 
+webView.getSettings().getBlockNetworkImage();
+ 
+webView.getSettings().setBlockNetworkLoads(true);
+ 
+webView.getSettings().getBlockNetworkLoads();
+ 
+webView.getSettings().setBuiltInZoomControls(true);
+ 
+webView.getSettings().getBuiltInZoomControls();
+ 
+webView.getSettings().setDisplayZoomControls(true);
+ 
+webView.getSettings().getDisplayZoomControls();
+ 
+webView.getSettings().setCursiveFontFamily("Algerian");
+ 
+webView.getSettings().getCursiveFontFamily();
+ 
+webView.getSettings().setFantasyFontFamily("Algerian");
+ 
+webView.getSettings().getFantasyFontFamily();
+ 
+webView.getSettings().setFixedFontFamily("Algerian");
+ 
+webView.getSettings().getFixedFontFamily();
+ 
+webView.getSettings().setSerifFontFamily("Algerian");
+ 
+webView.getSettings().getSerifFontFamily();
+ 
+webView.getSettings().setSansSerifFontFamily("Algerian");
+ 
+webView.getSettings().getSansSerifFontFamily();
+ 
+webView.getSettings().setStandardFontFamily("Algerian");
+ 
+webView.getSettings().getStandardFontFamily();
+ 
+webView.getSettings().setDatabaseEnabled(true);
+ 
+webView.getSettings().getDatabaseEnabled();
+ 
+webView.getSettings().setDefaultFixedFontSize(14);
+ 
+webView.getSettings().getDefaultFixedFontSize();
+ 
+webView.getSettings().setDefaultFontSize(14);
+ 
+webView.getSettings().getDefaultFontSize();
+ 
+webView.getSettings().setMinimumFontSize(12);
+ 
+webView.getSettings().getMinimumFontSize();
+ 
+webView.getSettings().setDefaultFixedFontSize(12);
+ 
+webView.getSettings().getDefaultFixedFontSize();
+ 
+webView.getSettings().setMinimumLogicalFontSize(12);
+ 
+webView.getSettings().getMinimumLogicalFontSize();
+ 
+webView.getSettings().setDefaultTextEncodingName("utf-8");
+ 
+webView.getSettings().getDefaultTextEncodingName();
+ 
+webView.getSettings().setDomStorageEnabled(true);
+ 
+webView.getSettings().getDomStorageEnabled();
+ 
+webView.getSettings().setDisabledActionModeMenuItems(Mode);
+ 
+webView.getSettings().getDisabledActionModeMenuItems();
+ 
+webView.getSettings().setForceDark(WebSettings.FORCE_DARK_ON);//Api >=29;
+ 
+webView.getSettings().getForceDark();//Api >=29;
+ 
+webView.getSettings().setGeolocationEnabled(true);
+ 
+webView.getSettings().setLayoutAlgorithm(WebSettings.LayoutAlgorithm.TEXT_AUTOSIZING);
+ 
+webView.getSettings().getLayoutAlgorithm();
+ 
+webView.getSettings().setLoadsImagesAutomatically(true);
+ 
+webView.getSettings().getLoadsImagesAutomatically();
+ 
+webView.getSettings().setLoadWithOverviewMode(true);
+ 
+webView.getSettings().getLoadWithOverviewMode();
+ 
+webView.getSettings().setMediaPlaybackRequiresUserGesture(true);
+ 
+webView.getSettings().getMediaPlaybackRequiresUserGesture();
+ 
+webView.getSettings().setNeedInitialFocus(true);
+ 
+webView.getSettings().setOffscreenPreRaster(true);
+ 
+webView.getSettings().getOffscreenPreRaster();
+ 
+webView.getSettings().setSafeBrowsingEnabled(true);
+ 
+webView.getSettings().getSafeBrowsingEnabled();
+ 
+webView.getSettings().setSupportMultipleWindows(true);
+ 
+webView.getSettings().setSupportZoom(true);
+ 
+webView.getSettings().setTextZoom(20);
+ 
+webView.getSettings().getTextZoom();
+ 
+webView.getSettings().setUserAgentString("user-agent");
+ 
+webView.getSettings().getUserAgentString();
+ 
+webView.getSettings().setUseWideViewPort(true);
+ 
+webView.getSettings().getUseWideViewPort();
+ 
+webView.createPrintDocumentAdapter("document");//Api >=21.
+ 
+webView.createWebMessageChannel();//Api >=23.
+ 
+webView.destroy();//Destroy the internal state of webView.
+ 
+webView.documentHasImages(Message message);//Queries the document to see if it contains any image reference.
+ 
+webView.evaluateJavascript("script",ValueCallback);
+ 
+webView.removeJavascriptInterface("name");//Remove a previously injected Java object  from this webview.
+ 
+webView.addJavascriptInterface(Object object,"name");
+ 
+webView.postUrl("https://google.com",byte[] posteddata);//Loads the URL with postData using "POST" method into this webView.
+ 
+//If url is not a netwrok url, it will be loaded with "loadUrl()",
+ 
+webView.postVisualStateCallback(1, WebView.VisualStateCallback visual);//Api >=23.
+ 
+webView.postWebMessage(WebMessage webmessage, Uri uri);
+ 
+webView.setOverScrollMode(1);//Set the over-scroll mode for this view.
+ 
+webView.setInitialScale(1);//Set the initial scale for the webView, 0 is default.
+ 
+webView.setLayoutParams(ViewGroup.LayoutParams params);//Set the layout parameters associated with this view.
+ 
+webView.setNetworkAvailable(true);//Inform the webView of the network state.
+ 
+webView.setScrollBarStyle(1);//Specify the style of the scoolbars.
+ 
+webView.zoomIn();//Perform zoom-in in the webView.
+ 
+webView.zoomOut();//Perform zoom-out in the webView.
+ 
+webView.zoomBy();//Api >=21.
+ 
+webView.invokeZoomPicker();//Invokes the graphical zoom picker widgets for the webView.
+ 
+webView.onCheckIsTextEditor();
+ 
+webView.onCreateInputConnection(EditorInfo editor);
+ 
+webView.onDragEvent(DragEvent drag);
+ 
+webView.onFinishTemporaryDetach();
+ 
+webView.onGenericMotionEvent(MotionEvent motion);
+ 
+webView.onHoverEvent(MotionEvent motion);
+ 
+webView.onKeyDown(1,KeyEvent.changeAction());
+ 
+webView.onKeyUp(1,KeyEvent.changeAction());
+ 
+webView.onKeyMultiple(1,1, KeyEvent.changeAction());
+ 
+webView.onPause();
+ 
+webView.onResume();
+ 
+webView.onProvideAutofillVirtualStructure(new );
+ 
+webView.onProvideVirtualStructure();
+ 
+webView.onTouchEvent();
+ 
+webView.onTrackballEvent();
+ 
+webView.onWindowFocusChanged(true);
+ 
+
+ 
+webView.setDownloadListener(new DownloadListener() {
+ 
+@Override
+ 
+public void onDownloadStart(String s, String s1, String s2, String s3, long l) {
+ 
+}
+ 
+});
+ 
+
+ 
+webView.setTextClassifier(new TextClassifier() {//Api >=27;
+ 
+@NonNull
+ 
+@Override
+ 
+public TextSelection suggestSelection(@NonNull TextSelection.Request request) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public TextSelection suggestSelection(@NonNull CharSequence text, int selectionStartIndex, int selectionEndIndex, @Nullable LocaleList defaultLocales) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public TextClassification classifyText(@NonNull TextClassification.Request request) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public TextClassification classifyText(@NonNull CharSequence text, int startIndex, int endIndex, @Nullable LocaleList defaultLocales) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public TextLinks generateLinks(@NonNull TextLinks.Request request) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@Override
+ 
+public int getMaxGenerateLinksTextLength() {
+ 
+  return 0;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public TextLanguage detectLanguage(@NonNull TextLanguage.Request request) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@NonNull
+ 
+@Override
+ 
+public ConversationActions suggestConversationActions(@NonNull ConversationActions.Request request) {
+ 
+  return null;
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onSelectionEvent(@NonNull SelectionEvent event) {
+ 
+
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onTextClassifierEvent(@NonNull TextClassifierEvent event) {
+ 
+
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void destroy() {
+ 
+
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean isDestroyed() {
+ 
+  return false;
+ 
+}
+ 
+});
+ 
+webView.getTextClassifier();//Api >=27.
+ 
+
+ 
+webView.setWebViewClient(new WebViewClient(){
+ 
+@Override
+ 
+public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
+ 
+  return super.shouldOverrideUrlLoading(view, request);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onPageStarted(WebView view, String url, Bitmap favicon) {
+ 
+  super.onPageStarted(view, url, favicon);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onPageFinished(WebView view, String url) {
+ 
+  super.onPageFinished(view, url);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onLoadResource(WebView view, String url) {
+ 
+  super.onLoadResource(view, url);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onPageCommitVisible(WebView view, String url) {
+ 
+  super.onPageCommitVisible(view, url);
+ 
+}
+ 
+
+ 
+@Nullable
+ 
+@Override
+ 
+public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
+ 
+  return super.shouldInterceptRequest(view, request);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
+ 
+  super.onReceivedError(view, request, error);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedHttpError(WebView view, WebResourceRequest request, WebResourceResponse errorResponse) {
+ 
+  super.onReceivedHttpError(view, request, errorResponse);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onFormResubmission(WebView view, Message dontResend, Message resend) {
+ 
+  super.onFormResubmission(view, dontResend, resend);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void doUpdateVisitedHistory(WebView view, String url, boolean isReload) {
+ 
+  super.doUpdateVisitedHistory(view, url, isReload);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedSslError(WebView view, SslErrorHandler handler, SslError error) {
+ 
+  super.onReceivedSslError(view, handler, error);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedClientCertRequest(WebView view, ClientCertRequest request) {
+ 
+  super.onReceivedClientCertRequest(view, request);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedHttpAuthRequest(WebView view, HttpAuthHandler handler, String host, String realm) {
+ 
+  super.onReceivedHttpAuthRequest(view, handler, host, realm);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean shouldOverrideKeyEvent(WebView view, KeyEvent event) {
+ 
+  return super.shouldOverrideKeyEvent(view, event);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onUnhandledKeyEvent(WebView view, KeyEvent event) {
+ 
+  super.onUnhandledKeyEvent(view, event);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onScaleChanged(WebView view, float oldScale, float newScale) {
+ 
+  super.onScaleChanged(view, oldScale, newScale);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedLoginRequest(WebView view, String realm, @Nullable String account, String args) {
+ 
+  super.onReceivedLoginRequest(view, realm, account, args);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+ 
+  return super.onRenderProcessGone(view, detail);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onSafeBrowsingHit(WebView view, WebResourceRequest request, int threatType, SafeBrowsingResponse callback) {
+ 
+  super.onSafeBrowsingHit(view, request, threatType, callback);
+ 
+}
+ 
+});
+ 
+
+ 
+//webChromeClient allow you to handle js dialog,title, progress....
+ 
+webView.setWebChromeClient(new WebChromeClient(){
+ 
+@Override
+ 
+public void onProgressChanged(WebView view, int newProgress) {
+ 
+  super.onProgressChanged(view, newProgress);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedTitle(WebView view, String title) {
+ 
+  super.onReceivedTitle(view, title);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedIcon(WebView view, Bitmap icon) {
+ 
+  super.onReceivedIcon(view, icon);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onReceivedTouchIconUrl(WebView view, String url, boolean precomposed) {
+ 
+  super.onReceivedTouchIconUrl(view, url, precomposed);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onShowCustomView(View view, CustomViewCallback callback) {
+ 
+  super.onShowCustomView(view, callback);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onHideCustomView() {
+ 
+  super.onHideCustomView();
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onCreateWindow(WebView view, boolean isDialog, boolean isUserGesture, Message resultMsg) {
+ 
+  return super.onCreateWindow(view, isDialog, isUserGesture, resultMsg);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onRequestFocus(WebView view) {
+ 
+  super.onRequestFocus(view);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onCloseWindow(WebView window) {
+ 
+  super.onCloseWindow(window);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onJsAlert(WebView view, String url, String message, JsResult result) {
+ 
+  return super.onJsAlert(view, url, message, result);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onJsConfirm(WebView view, String url, String message, JsResult result) {
+ 
+  return super.onJsConfirm(view, url, message, result);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onJsPrompt(WebView view, String url, String message, String defaultValue, JsPromptResult result) {
+ 
+  return super.onJsPrompt(view, url, message, defaultValue, result);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onJsBeforeUnload(WebView view, String url, String message, JsResult result) {
+ 
+  return super.onJsBeforeUnload(view, url, message, result);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onGeolocationPermissionsShowPrompt(String origin, GeolocationPermissions.Callback callback) {
+ 
+  super.onGeolocationPermissionsShowPrompt(origin, callback);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onGeolocationPermissionsHidePrompt() {
+ 
+  super.onGeolocationPermissionsHidePrompt();
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onPermissionRequest(PermissionRequest request) {
+ 
+  super.onPermissionRequest(request);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void onPermissionRequestCanceled(PermissionRequest request) {
+ 
+  super.onPermissionRequestCanceled(request);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onConsoleMessage(ConsoleMessage consoleMessage) {
+ 
+  return super.onConsoleMessage(consoleMessage);
+ 
+}
+ 
+
+ 
+@Nullable
+ 
+@Override
+ 
+public Bitmap getDefaultVideoPoster() {
+ 
+  return super.getDefaultVideoPoster();
+ 
+}
+ 
+
+ 
+@Nullable
+ 
+@Override
+ 
+public View getVideoLoadingProgressView() {
+ 
+  return super.getVideoLoadingProgressView();
+ 
+}
+ 
+
+ 
+@Override
+ 
+public void getVisitedHistory(ValueCallback<String[]> callback) {
+ 
+  super.getVisitedHistory(callback);
+ 
+}
+ 
+
+ 
+@Override
+ 
+public boolean onShowFileChooser(WebView webView, ValueCallback<Uri[]> filePathCallback, FileChooserParams fileChooserParams) {
+ 
+  return super.onShowFileChooser(webView, filePathCallback, fileChooserParams);
+ 
+}
+ 
+});
+ 

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+	android:background="@drawable/ic_wallpaper"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#527DA3"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/back"
+			android:onClick="back"
+            app:srcCompat="@android:drawable/ic_menu_revert"
+            android:layout_width="?attr/actionBarSize"
+            android:layout_height="?attr/actionBarSize"
+            android:background="?attr/selectableItemBackground"
+            android:tint="#ffffff" />
+
+        <de.hdodenhof.circleimageview.CircleImageView
+			android:id="@+id/profileCircleImageView"
+			android:layout_width="46dp"
+			android:layout_height="46dp"
+			app:civ_border_width="5dp"
+			app:civ_border_color="@color/imageBorderColor"
+			android:src="@drawable/ic_user"
+			android:layout_marginRight="10dp"/>
+
+		
+        <View
+            android:layout_width="7dp"
+            android:layout_height="0dp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingLeft="3dp"
+            android:paddingRight="3dp">
+
+            <TextView
+                app:fontFamily="sans-serif-medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/app_name"
+                android:textStyle="bold"
+                android:textColor="@android:color/white" />
+
+            <TextView
+                android:id="@+id/status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Online"
+                android:textAppearance="@style/TextAppearance.AppCompat.Caption"
+                android:textColor="#F5F5F5" />
+
+        </LinearLayout>
+		
+		
+		<LinearLayout
+			android:id="@+id/lyt_back"
+			android:layout_width="wrap_content"
+			android:layout_height="?attr/actionBarSize"
+			android:gravity="center_horizontal"
+			android:orientation="horizontal"
+			android:paddingLeft="3dp"
+			android:paddingRight="3dp">
+
+			<ImageView
+				android:id="@+id/menu"
+				app:srcCompat="@drawable/menu"
+				android:onClick="btShowPopupMenu"
+				android:background="?attr/selectableItemBackground"
+				android:clickable="true"
+				android:layout_width="36dp"
+				android:layout_height="36dp"
+				android:layout_marginTop="10dp"
+				android:layout_marginLeft="70dp"
+				android:gravity="center_horizontal"
+				android:layout_centerHorizontal="true"
+				android:layout_centerVertical="true" />
+			
+
+		</LinearLayout>
+
+        <android.support.v7.widget.Toolbar
+            android:id="@+id/toolbar"
+            app:contentInsetStartWithNavigation="0dp"
+            app:popupTheme="@style/AppTheme"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:theme="@style/AppTheme" />
+
+    </LinearLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+		
+
+
+        <android.support.v7.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:overScrollMode="never"
+            android:paddingTop="5dp"
+            android:paddingBottom="5dp"
+            android:scrollbars="vertical"
+            android:scrollingCache="true"	/>	
+		
+		<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+			xmlns:app="http://schemas.android.com/apk/res-auto"
+			android:id="@+id/lyt_parent"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="30dp"
+			android:layout_marginStart="35dp"
+			android:gravity="end"
+			android:orientation="horizontal"
+			android:paddingLeft="10dp"
+			android:paddingTop="1dp"
+			android:paddingRight="10dp"
+			android:paddingBottom="1dp">
+
+			<android.support.v7.widget.CardView
+				android:visibility="gone"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_margin="3dp"
+				android:minHeight="32dp"
+				android:id="@+id/sender"
+				app:cardBackgroundColor="#E1FFC7"
+				app:cardCornerRadius="5dp"
+				app:cardElevation="1dp"
+				app:cardUseCompatPadding="false">
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:minWidth="180dp"
+					android:orientation="vertical"
+					android:paddingLeft="5dp"
+					android:paddingTop="5dp"
+					android:paddingRight="5dp"
+					android:paddingBottom="5dp">
+					
+					<android.support.v4.widget.NestedScrollView 
+						android:layout_width="fill_parent"
+						android:layout_height="fill_parent"
+						android:animateLayoutChanges="true"
+						app:layout_behavior="@string/appbar_scrolling_view_behavior"
+						android:fillViewport="true"
+						android:minHeight="32dp"
+						android:maxHeight="350dp">
+						
+
+					<TextView
+						android:id="@+id/sender_message"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="5dp"
+						android:layout_marginRight="5dp"
+						android:textStyle="bold"
+						android:textColor="@android:color/black"
+					/>
+					</android.support.v4.widget.NestedScrollView>
+					
+					<LinearLayout
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_gravity="end"
+						android:orientation="horizontal">
+
+						<TextClock
+							android:id="@+id/text_time"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:gravity="center"
+							android:format12Hour="hh:mm:ss"
+							android:textColor="#BDBDBD"
+							android:textSize="12sp" />
+
+						<View
+							android:layout_width="5dp"
+							android:layout_height="0dp" />
+
+						<ImageView
+							android:layout_width="15dp"
+							android:layout_height="15dp"
+							app:srcCompat="@drawable/confirmation"
+							app:tint="#42BDEE" />
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+			</android.support.v7.widget.CardView>
+
+		</LinearLayout>
+
+
+		<!-- Reciever -->
+
+
+		<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+			xmlns:app="http://schemas.android.com/apk/res-auto"
+			android:id="@+id/lyt_parent2"
+			android:layout_marginTop="50dp"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginEnd="35dp"
+			android:gravity="start"
+			android:layout_below="@id/lyt_parent"
+			android:orientation="horizontal"
+			android:paddingLeft="10dp"
+			android:paddingTop="2dp"
+			android:paddingRight="10dp"
+			android:paddingBottom="2dp">
+
+			<android.support.v7.widget.CardView
+				android:visibility="gone"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_margin="3dp"
+				android:minHeight="32dp"
+				android:id="@+id/receiver"
+				app:cardBackgroundColor="@android:color/white"
+				app:cardCornerRadius="5dp"
+				app:cardElevation="1dp"
+				app:cardUseCompatPadding="false">
+
+				<LinearLayout
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:minWidth="180dp"
+					android:orientation="vertical"
+					android:paddingLeft="5dp"
+					android:paddingTop="5dp"
+					android:paddingRight="5dp"
+					android:paddingBottom="5dp">
+					
+					<android.support.v4.widget.NestedScrollView 
+						android:layout_width="fill_parent"
+						android:layout_height="fill_parent"
+						android:animateLayoutChanges="true"
+						app:layout_behavior="@string/appbar_scrolling_view_behavior"
+						android:fillViewport="true"
+						android:minHeight="32dp"
+						android:maxHeight="350dp">
+
+					<TextView
+						android:id="@+id/receiver_message"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_marginLeft="5dp"
+						android:layout_marginRight="5dp"
+						android:textAppearance="@style/TextAppearance.AppCompat.Subhead"
+						android:textColor="@android:color/black"
+						android:textStyle="normal" />
+					
+					</android.support.v4.widget.NestedScrollView>
+
+					<LinearLayout
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:layout_gravity="end"
+						android:orientation="horizontal">
+
+						<TextClock
+							android:id="@+id/text_time2"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:gravity="center"
+							android:format12Hour="hh:mm:ss"
+							android:textColor="#BDBDBD"
+							android:textSize="12sp" />
+
+						<View
+							android:layout_width="5dp"
+							android:layout_height="0dp" />
+
+					</LinearLayout>
+
+				</LinearLayout>
+
+			</android.support.v7.widget.CardView>
+
+
+		</LinearLayout>
+		
+    </RelativeLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/white"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:orientation="horizontal">
+
+            <ImageView
+                app:srcCompat="@drawable/camera"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:padding="13dp" />
+
+            <EditText
+                android:id="@+id/message"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                android:hint="Message"
+                android:imeOptions="actionSearch" />
+
+            <ImageView
+                app:srcCompat="@drawable/share"
+                app:tint="#BDBDBD"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:padding="14dp" />
+
+            <ImageView
+                android:id="@+id/send"
+                app:srcCompat="@drawable/send"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:clickable="true"
+                android:padding="12dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

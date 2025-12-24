@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+	android:background="@drawable/cardshape"
+    android:padding="15dp">
+
+    <EditText
+        android:id="@+id/editText1"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:hint="Enter Persons Name"
+        android:padding="10dp"
+        android:singleLine="true"
+        android:inputType="textCapWords" />
+
+    <EditText
+        android:id="@+id/editText2"
+        android:layout_width="fill_parent"
+        android:layout_height="100dp"
+        android:ems="10"
+        android:lines="10"
+        android:minLines="5"
+        android:maxLines="15"
+        android:layout_marginBottom="15dp"
+        android:gravity="top|left"
+        android:hint="Enter Account Number"
+        android:inputType="textMultiLine"
+        android:layout_below="@+id/editText1"
+        android:padding="10dp" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save"
+        android:padding="5dp"
+        android:background="@drawable/buttonstyle"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:id="@+id/button1"
+        android:layout_below="@+id/editText2"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentStart="true" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Check"
+        android:padding="5dp"
+        android:background="@drawable/buttonstyle"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:id="@+id/button2"
+        android:layout_below="@+id/editText2"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentEnd="true" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:text="Account Numbers are saved in internal Memory of the app and cannot be accessed by anyone"
+        android:id="@+id/textView18"
+        android:layout_marginTop="25dp"
+        android:layout_below="@+id/button2"
+        android:layout_centerHorizontal="true" />
+
+</RelativeLayout>
